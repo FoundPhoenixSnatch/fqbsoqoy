@@ -1,0 +1,6 @@
+[ ] Invent a project with an unnecessarily dramatic name
+[ ] Add one more ASCII animal
+[ ] Learn a useful keyboard shortcut
+[x] Create a few files
+[ ] Take a short break
+[ ] Come back with a better idea

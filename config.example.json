@@ -1,0 +1,11 @@
+{
+  "app_name": "Tiny Experiments",
+  "version": "1.0.0",
+  "debug": false,
+  "default_mood": "curious",
+  "features": {
+    "ascii_art": true,
+    "random_quotes": true,
+    "number_game": true
+  }
+}
