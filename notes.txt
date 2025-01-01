@@ -1,0 +1,9 @@
+Random notes
+============
+
+Not every file needs a serious purpose.
+
+This repository can be a sandbox for experiments, tiny scripts, strange ideas,
+and things that do not belong anywhere else yet.
+
+Remember: commit early, take breaks, and have fun.

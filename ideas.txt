@@ -1,0 +1,9 @@
+Ideas for later:
+
+1. Build a random project name generator.
+2. Create a tiny terminal animation.
+3. Add a daily Git command generator.
+4. Make a collection of useful code snippets.
+5. Turn the number game into a larger puzzle game.
+6. Add colorful terminal output.
+7. Keep one file completely pointless, just for fun.
